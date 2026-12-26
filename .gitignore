@@ -1,0 +1,13 @@
+dist/
+bin/
+obj/
+.vs/
+*.exe
+*.pdb
+*.zip
+*.log
+*.user
+*.reg
+*.local
+.env*
+
